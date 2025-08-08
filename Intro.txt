@@ -1,0 +1,300 @@
+Introduction to SQL :
+
+    SQL -> Structured Query Language
+
+
+
+What is Data?
+
+    data refers to raw facts and figures that describe the characteristics of an entity.
+
+    These facts alone may not have meaning until they are processed.
+
+
+What is Entity?
+
+    An Entity is anything that exists and has a distinct identity.
+
+    it can be a living or non-living thing
+
+    examples :
+
+        living : a person,a student,a doctor,a pet
+
+        non-living : book,a car, laptop,mobile
+
+
+What are Attributes?
+
+    an Attribute ( also known as property ) describes a characteristics of an entity.
+
+
+    example : 
+
+        a Student is an Entity :
+
+            Their Attributes are,
+
+                    Name,
+                    age,
+                    Roll Number,
+                    Class
+
+                Each Attribute provides specific details about the entity.
+
+
+What are RAW Facts?
+
+    RAW facts are unprocessed pieces of information that do not have a clear meaning on their own.
+
+    example :
+
+        200
+        red
+        5.5 inches
+
+        -> speed = 200
+        -> color = red
+        -> height = 5.5 inches
+
+
+What is a Database?
+
+    a Database is a Structured place where we store data in  a systematic and organized way.
+
+    instead of keeping information in notebooks or excelsheets, Databases allow us to store,retrive 
+      and manage data efficiently using a computer.
+
+
+Database Operations :)  -> CRUD
+
+    1. C - create -> insert a new data
+    2. R - read -> retrieve data
+    3. U - update -> modify existing data
+    4. D - delete -> remove data
+
+
+Short Notes :
+
+    -> Data is the Raw information we collect
+    
+    -> Entities represent real-world objects ) living and non-living (
+
+    -> Attributes are characteristics of an entity
+
+    -> A Database helps us store, manage and organize data efficiently
+
+    -> CRUD Operations are the Foundation of Database Management.
+
+
+DATABASE :
+
+	DBMS-[Database Management System] :
+
+		is software that allows users to store,retrieve,manipulate and manage data efficiently.
+
+	   
+
+Types of DATA :
+
+	1. Structrued - Relational Data    ---> Relational Database --->RDBMS
+	2. Unstructrued - Non Releational data  ---> Nosql Database
+	3. SemiStructrued
+
+
+
+Key features of DBMS :
+
+	Data Storage & Retrieval
+	Data Security
+	Data Integrity
+	Backup & recovery
+
+
+Types of DBMS :
+
+	1. RDBMS -> Relational Database Management System
+		
+		ex : Mqsql,Postgresql,Sql server
+
+	2. Hierarchical DBMS :
+		
+		-> Organizes data in a tree-like structure
+
+		ex : IBM IMS
+
+	3. Network DBMS :
+		
+		-> Uses a graph structure to represent relationships
+
+		ex : IDMS
+
+	4. Object-Oriented DBMS[OODBMS] :
+
+		-> Stores data as objects
+
+		ex: db4o
+
+		
+RDBMS - Benefits & Limitations :
+
+	RDBMS :
+
+		datas stored in table format
+
+		ex:
+		   
+    		   Student --> Name,Roll no,Dept
+
+		   Marks --> Subject,Marks,Student ID
+
+
+	ACID - Data secure & Reliable :
+
+		A - Atomicity --> Full ah complete aagum , illa full ah cancel aagum
+
+		C - Consistency --> Rules follow panni data update aaganum
+
+		I - Isolation --> Multiple users same time'la work pannalum data conflicts vara koodathu
+
+		D - Durability --> System crash ana kooda saved data lost aagakoodathu,backup and recovery mechanisms irukku
+
+
+
+	Normalization :
+
+		
+
+		
+	Scalability :
+
+	Data Integrity:
+
+	Security :
+
+
+Database Objects :
+
+	tables
+
+	Stored Procedure
+
+	Functions
+
+	Index
+
+	Constraints
+	
+	Trigger
+
+	Cursor
+
+	Views
+
+
+Types of sql Languages & Commands :
+
+	DDL – Data Definition Language
+	DML - Data Manipulation Language
+	DCL – Data Control Language
+	TCL – Transaction Control Language
+	DQL – Data Query Language
+
+
+DDL – Data Definition Language : -> Defines the structure of a database
+	
+	CREATE  --> create table,databses,etc
+	RENAME  --> Rename tables or coulmns
+	ALTER   --> Modifies the table structure
+	DROP	--> Delete a column,table/database permanently
+	TRUNCATE --> Removes all records from table but keeps the structure.
+
+DML - Data Manipulation Language : -> Works with the data inside the table.
+
+	INSERT  --> add new records
+	UPDATE  --> modifies existing records
+	DELETE  --> removes specific records
+
+DCL – Data Control Language
+
+	GRANT    --> give users access to the database.
+	REVOKE   --> Removes access from users.
+
+
+TCL – Transaction Control Language
+
+	COMMIT      --> save changes permanently
+	ROLLBACK    --> cancels uncommited changes
+	SAVEPOINT   --> creates a temporary checkpoint in a transactions
+
+DQL – Data Query Language
+
+	SELECT --> Retrieves data from tables.
+
+
+
+Data Types :
+
+	1. Numeric Data
+	2. String Data
+	3. Date & Time
+	4. Binary Data
+	5. Boolean Data
+	6. Special Data
+	
+	Numeric Data Type :
+
+		INT           -->  Whole Numbers [1,2,20,30,100,etc...]
+		BIGINT        -->  Large Numbers
+		SMALLINT       -->  Small Numbers
+		DECIMAL(p,s)  -->  Decimal Numbers(34.56,99.99)
+
+	Character and String Data Types :
+
+		CHAR(n)     --> Fixed Length Text
+		VARCHAR(n)  --> Variable-length text
+		TEXT        --> Stores a long text
+
+		'Varun'
+
+	Date & Time Data Types :
+	
+		DATE       ---> Stores only Date(yyyy-mm-dd)
+		TIME       ---> Stores only time(HH-MM-SS)
+		DATETIME   ---> Stores both date and time
+		TIMESTAMP  ---> Date and time with timezone Support
+
+
+	Binary Data Types : 
+
+		BINARY     --> Fixed length Binary data
+		VARBINARY  --> Variable-length binary data
+
+	Boolean Data Type :
+
+		BOOLEAN - Stores TRUE or FALSE
+
+	Special Data Types :
+
+		UUID   --> Universally Unique Identifier  
+		JSON   --> Stores JSON formatted data
+		XML    --> Stores XML formatted data
+
+
+Constraints : [Rules for Accurate Data Storage]
+
+	PRIMARY KEY     --> Ensure unique & non-null values in coulmn
+	UNIQUE          --> No duplicate values allowed
+	FOREIGN KEY     --> Links a coulmn to another table
+	CHECK           --> Ensures a column follows a certain condition
+	NOT NULL        --> Prevent Empty Values
+	DEFAULT         --> Sets a default value if no value is given
+	AUTO INCREMENT  --> Automatically generates unique numbers
+
+comments :
+
+	inline comments     --> -- query
+	multiline comments  --> /*  df
+				    gh */
+
+
