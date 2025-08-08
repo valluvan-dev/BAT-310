@@ -1,0 +1,189 @@
+-- DDL Data Definition Language :
+
+-- create database :
+/*
+Syntax :
+
+	create database db_name;
+*/
+
+create database flipcart;
+
+use flipcart;
+
+-- table cration :
+/*
+Syntax :
+
+CREATE TABLE table_name (
+column1 datatype constraints,
+column2 datatype constraints,
+...
+);
+
+*/ 
+
+create table employees(
+emp_id int primary key,
+name varchar(50) not null,
+salary decimal(10,2) 
+);
+
+-- describe table_name 
+
+describe employees;
+
+show databases;
+
+show tables;
+
+show schemas;
+
+-- Alter Table :
+
+-- add a new column :
+
+alter table employees add city varchar(30);
+
+-- Adding a constraints to an existing columns :
+
+alter table employees modify salary decimal(10,2) not null;
+
+-- Modify data Type :
+
+alter table employees modify city varchar(50);
+
+-- Rename a column :
+
+alter table employees rename column name to emp_name;
+
+-- drop a column :
+
+alter table employees drop column city;
+
+-- Drop a table :
+
+drop table employees;
+
+-- Truncate :
+
+truncate table employees;
+
+
+
+
+-- DML : Data Manipulation Language :
+
+-- insert : data add
+
+/* 
+syntax :
+
+INSERT INTO tablename (column1,column2,...) VALUES(value1,value2,...);
+
+	- columns & values count must be same
+*/
+
+insert into employees(emp_id,emp_name,salary) values(101,"varun",30000);
+
+insert into employees(emp_id,emp_name,salary) values(102,"Riyazni",35000);
+
+insert into employees(emp_id,emp_name) values(102,"amar");
+
+insert into employees values(103,"Amar",45000);
+
+insert into employees values(104,"Priyanka",60000),(105,"Hari",30000),(106,"Mathan",60000);
+
+
+-- Update :
+
+/*
+syntax :
+
+update tablename set columnname = newvalue where condition;
+
+*/
+
+update employees set salary = 55000 where emp_name = "varun";
+
+update employees set salary = 25000 where salary = 60000;
+
+-- Delete :
+
+/*
+Syntax :
+
+delete from tablename where condition
+
+*/
+
+delete from employees where emp_id = 106;
+
+-- Delete All Records :
+
+delete from employees;
+
+
+-- DQL Commands : SELECT
+
+/*
+	1. Simple Select
+    2. Complex Select 
+    
+*/
+-- Simple Select :
+
+-- Retrive all rows and Columns :
+
+-- Syntax : select * from tablename
+
+select * from employees;
+
+-- selecting specific columns :
+
+-- Syntax : select column1,column2 from tablename;
+
+select emp_name,salary from employees;
+
+-- 08-08-2025 :
+
+-- using Where Condition :
+
+select emp_name from employees where salary = 35000;
+
+
+
+-- Create Sample DATA :
+
+create table amazon_employees (
+empd_id int primary key,
+emp_name varchar(50),
+job_desc varchar(50),
+salary decimal(10,2)
+);
+
+
+INSERT INTO amazon_employees VALUES(1,'Ram','ADMIN',1000000);
+INSERT INTO amazon_employees VALUES(2,'Harini','MANAGER',2500000);
+INSERT INTO amazon_employees VALUES(3,'George','SALES',2000000);
+INSERT INTO amazon_employees VALUES(4,'Ramya','SALES',1300000);
+INSERT INTO amazon_employees VALUES(5,'Meena','HR',2000000);
+INSERT INTO amazon_employees VALUES(6,'Ashok','MANAGER',3000000);
+INSERT INTO amazon_employees VALUES(7,'Abdul','HR',2000000);
+INSERT INTO amazon_employees VALUES(8,'Ramya','ENGINEER',1000000);
+INSERT INTO amazon_employees VALUES(9,'Raghu','CEO',8000000);
+INSERT INTO amazon_employees VALUES(10,'Arvind','MANAGER',2800000);
+INSERT INTO amazon_employees VALUES(11,'Akshay','ENGINEER',1000000);
+INSERT INTO amazon_employees VALUES(12,'John','ADMIN',2200000);
+INSERT INTO amazon_employees VALUES(13,'Abinaya','ENGINEER',2100000);
+INSERT INTO amazon_employees(empd_id,emp_name,job_desc)VALUES(14,'Abi','ENGINEER');
+INSERT INTO amazon_employees(empd_id,emp_name,job_desc)VALUES(15,'Riyazni','SALES');
+INSERT INTO amazon_employees(empd_id,emp_name,job_desc)VALUES(16,'Hari','MANAGER');
+
+
+
+select * from amazon_employees;
+
+
+
+
